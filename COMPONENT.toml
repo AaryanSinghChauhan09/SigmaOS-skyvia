@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-skyvia"
+version = "0.1.0"
+category = "data-science"
+description = "Skyvia cloud data integration and backup for SigmaOS"
