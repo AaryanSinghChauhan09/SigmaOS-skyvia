@@ -1,6 +1,6 @@
 ---
 name: sigmaos-skyvia-maintenance
-description: Maintain SigmaOS-skyvia (system): Skyvia cloud data integration and backup for SigmaOS
+description: "Maintain SigmaOS-skyvia (system): Skyvia cloud data integration and backup for SigmaOS"
 ---
 
 # SigmaOS-skyvia Maintenance & Parity Skill
